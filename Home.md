@@ -1,4 +1,4 @@
-Welc# ome to the wallaby wiki!
+Welcome to the Wallaby wiki!
 
 You'll find the Wallaby documentation below, but also, here we will link to common problems with their solutions for the platform.
 
